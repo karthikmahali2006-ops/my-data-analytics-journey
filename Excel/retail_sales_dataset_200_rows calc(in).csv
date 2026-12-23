@@ -1,0 +1,213 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Product,Category,Quantity,Unit_Price_INR,Discount_Percent,Sales_Amount_INR,Profit_INR,State,City,Salesperson,Payment_Method,Sales_Channel
+ORD-0078,1/2/2026,CUST-053,Sahana,Keyboard,Accessories,2,900,0,1800,500,Karnataka,Mangaluru,Nisha,Credit Card,Online
+ORD-0197,1/9/2026,CUST-048,Kavya,Pen Pack,Stationery,5,120,10,540,185,Andhra Pradesh,Tirupati,Priya,Debit Card,Phone Order
+ORD-0015,1/10/2026,CUST-015,Kavya,Headphones,Electronics,6,2200,10,11880,2970,Tamil Nadu,Salem,Rahul,Cash,Online
+ORD-0018,1/11/2026,CUST-076,Naveen,Smartphone,Electronics,2,18000,5,34200,4950,Karnataka,Bengaluru,Divya,Net Banking,Online
+ORD-0137,1/11/2026,CUST-042,Vikram,Smart Watch,Electronics,2,4200,10,7560,1590,Andhra Pradesh,Visakhapatnam,Nisha,Credit Card,Online
+ORD-0190,1/12/2026,CUST-012,Aditya,Notebook,Stationery,5,80,10,360,115,Andhra Pradesh,Visakhapatnam,Nisha,Cash,Online
+ORD-0039,1/13/2026,CUST-085,Ishita,Notebook,Stationery,4,80,0,320,100,Kerala,Thrissur,Sanjay,Credit Card,Store
+ORD-0019,1/17/2026,CUST-043,Ananya,Laptop,Electronics,4,52000,0,208000,31200,Tamil Nadu,Chennai,Divya,Credit Card,Phone Order
+ORD-0173,1/17/2026,CUST-078,Vikram,Keyboard,Accessories,7,900,15,5355,1513.75,Kerala,Thrissur,Nisha,Credit Card,Store
+ORD-0085,1/19/2026,CUST-059,Ananya,Desk,Furniture,7,8500,15,50575,9668.75,Andhra Pradesh,Visakhapatnam,Meena,Credit Card,Store
+ORD-0195,1/20/2026,CUST-018,Kavya,Water Bottle,Lifestyle,1,450,0,450,120,Andhra Pradesh,Tirupati,Nisha,Net Banking,Store
+ORD-0184,1/22/2026,CUST-004,Ananya,Headphones,Electronics,6,2200,15,11220,2805,Karnataka,Mangaluru,Arun,Net Banking,Store
+ORD-0042,1/23/2026,CUST-056,Aarav,Smartphone,Electronics,4,18000,5,68400,9900,Andhra Pradesh,Tirupati,Divya,Credit Card,Store
+ORD-0119,1/23/2026,CUST-085,Naveen,Water Bottle,Lifestyle,4,450,15,1530,412.5,Tamil Nadu,Madurai,Rahul,Debit Card,Phone Order
+ORD-0098,1/29/2026,CUST-038,Kavya,Smart Watch,Electronics,1,4200,5,3990,847.5,Kerala,Kochi,Meena,Debit Card,Online
+ORD-0143,1/30/2026,CUST-048,Rohan,Smartphone,Electronics,8,18000,0,144000,21600,Kerala,Thrissur,Priya,UPI,Phone Order
+ORD-0186,1/31/2026,CUST-021,Sahana,Keyboard,Accessories,8,900,0,7200,2000,Andhra Pradesh,Visakhapatnam,Sanjay,Debit Card,Store
+ORD-0012,2/2/2026,CUST-050,Aditya,Backpack,Lifestyle,7,1600,15,9520,2380,Karnataka,Mangaluru,Nisha,Net Banking,Store
+ORD-0110,2/2/2026,CUST-082,Sahana,Pen Pack,Stationery,4,120,20,384,136,Kerala,Kozhikode,Rahul,Debit Card,Online
+ORD-0027,2/5/2026,CUST-077,Ananya,Headphones,Electronics,2,2200,0,4400,1100,Tamil Nadu,Salem,Divya,Debit Card,Online
+ORD-0176,2/7/2026,CUST-058,Vikram,Mouse,Accessories,2,550,0,1100,320,Andhra Pradesh,Vijayawada,Nisha,UPI,Phone Order
+ORD-0136,2/9/2026,CUST-041,Lakshmi,Smart Watch,Electronics,1,4200,10,3780,795,Tamil Nadu,Madurai,Sanjay,Net Banking,Store
+ORD-0006,2/10/2026,CUST-030,Ananya,Smart Watch,Electronics,4,4200,5,15960,3390,Tamil Nadu,Chennai,Sanjay,Credit Card,Store
+ORD-0028,2/11/2026,CUST-054,Lakshmi,Water Bottle,Lifestyle,1,450,15,382.5,103.12,Karnataka,Mangaluru,Meena,Credit Card,Online
+ORD-0179,2/14/2026,CUST-009,Rohan,Office Chair,Furniture,3,6500,15,16575,3168.75,Andhra Pradesh,Tirupati,Sanjay,Debit Card,Phone Order
+ORD-0097,2/16/2026,CUST-056,Ananya,Laptop,Electronics,5,52000,0,260000,39000,Tamil Nadu,Coimbatore,Priya,Debit Card,Online
+ORD-0124,2/16/2026,CUST-011,Ananya,Mouse,Accessories,8,550,0,4400,1280,Kerala,Kochi,Sanjay,UPI,Phone Order
+ORD-0147,2/18/2026,CUST-072,Aditya,Water Bottle,Lifestyle,2,450,5,855,228.75,Tamil Nadu,Trichy,Rahul,Credit Card,Phone Order
+ORD-0077,2/20/2026,CUST-027,Ishita,Mouse,Accessories,1,550,15,467.5,139.38,Andhra Pradesh,Visakhapatnam,Rahul,UPI,Online
+ORD-0014,2/24/2026,CUST-081,Rohan,Laptop,Electronics,3,52000,15,132600,17550,Kerala,Kozhikode,Divya,Cash,Store
+ORD-0032,2/24/2026,CUST-071,Vikram,Backpack,Lifestyle,5,1600,0,8000,2000,Tamil Nadu,Coimbatore,Rahul,Credit Card,Phone Order
+ORD-0038,2/25/2026,CUST-049,Aarav,Smart Watch,Electronics,3,4200,20,10080,2070,Karnataka,Mysuru,Nisha,Cash,Online
+ORD-0120,2/25/2026,CUST-063,Sahana,Laptop,Electronics,7,52000,10,327600,45500,Tamil Nadu,Madurai,Priya,UPI,Store
+ORD-0127,2/25/2026,CUST-045,Naveen,Keyboard,Accessories,8,900,0,7200,2000,Karnataka,Mangaluru,Meena,UPI,Store
+ORD-0118,2/28/2026,CUST-009,Sahana,Laptop,Electronics,7,52000,15,309400,40950,Karnataka,Mangaluru,Nisha,Credit Card,Phone Order
+ORD-0122,2/28/2026,CUST-084,Naveen,Pen Pack,Stationery,7,120,0,840,280,Kerala,Thrissur,Divya,Debit Card,Store
+ORD-0111,3/1/2026,CUST-013,Ishita,Headphones,Electronics,5,2200,10,9900,2475,Tamil Nadu,Chennai,Kavin,Debit Card,Store
+ORD-0175,3/2/2026,CUST-034,Rohan,Laptop,Electronics,7,52000,15,309400,40950,Karnataka,Mysuru,Nisha,Cash,Phone Order
+ORD-0071,3/3/2026,CUST-069,Vikram,Mouse,Accessories,4,550,5,2090,612.5,Karnataka,Bengaluru,Divya,Cash,Phone Order
+ORD-0114,3/4/2026,CUST-059,Ananya,Office Chair,Furniture,5,6500,0,32500,6500,Tamil Nadu,Madurai,Divya,Net Banking,Online
+ORD-0188,3/4/2026,CUST-035,Sahana,Pen Pack,Stationery,4,120,10,432,148,Tamil Nadu,Trichy,Divya,Cash,Online
+ORD-0043,3/5/2026,CUST-039,Naveen,Smartphone,Electronics,6,18000,20,86400,10800,Kerala,Kozhikode,Rahul,Debit Card,Store
+ORD-0060,3/6/2026,CUST-061,Ananya,Keyboard,Accessories,3,900,0,2700,750,Tamil Nadu,Salem,Divya,Debit Card,Phone Order
+ORD-0029,3/9/2026,CUST-083,Rohan,Backpack,Lifestyle,5,1600,10,7200,1800,Kerala,Kochi,Nisha,Credit Card,Online
+ORD-0134,3/12/2026,CUST-033,Rohan,Laptop,Electronics,5,52000,0,260000,39000,Tamil Nadu,Coimbatore,Meena,UPI,Online
+ORD-0129,3/15/2026,CUST-073,Aditya,Mouse,Accessories,1,550,0,550,160,Kerala,Thrissur,Priya,Cash,Phone Order
+ORD-0172,3/15/2026,CUST-078,Sahana,Backpack,Lifestyle,3,1600,0,4800,1200,Andhra Pradesh,Visakhapatnam,Arun,Cash,Online
+ORD-0116,3/16/2026,CUST-017,Naveen,Keyboard,Accessories,1,900,5,855,238.75,Kerala,Kochi,Rahul,Cash,Online
+ORD-0080,3/18/2026,CUST-035,Vikram,Keyboard,Accessories,4,900,20,2880,820,Andhra Pradesh,Vijayawada,Priya,UPI,Online
+ORD-0053,3/20/2026,CUST-028,Ananya,Smartphone,Electronics,4,18000,10,64800,9000,Karnataka,Bengaluru,Sanjay,Debit Card,Store
+ORD-0131,3/21/2026,CUST-021,Lakshmi,Smart Watch,Electronics,2,4200,0,8400,1800,Kerala,Kozhikode,Arun,UPI,Store
+ORD-0003,3/23/2026,CUST-055,Kavya,Keyboard,Accessories,5,900,0,4500,1250,Andhra Pradesh,Tirupati,Rahul,Cash,Online
+ORD-0189,3/23/2026,CUST-042,Lakshmi,Laptop,Electronics,7,52000,0,364000,54600,Kerala,Thrissur,Meena,Cash,Online
+ORD-0046,3/28/2026,CUST-085,Ananya,Backpack,Lifestyle,8,1600,20,10240,2560,Karnataka,Mangaluru,Rahul,Net Banking,Phone Order
+ORD-0099,3/31/2026,CUST-011,Lakshmi,Keyboard,Accessories,3,900,0,2700,750,Andhra Pradesh,Tirupati,Sanjay,Net Banking,Phone Order
+ORD-0022,4/8/2026,CUST-069,Sahana,Desk,Furniture,4,8500,0,34000,6800,Kerala,Kochi,Kavin,Debit Card,Online
+ORD-0167,4/8/2026,CUST-037,Kavya,Pen Pack,Stationery,1,120,20,96,34,Andhra Pradesh,Visakhapatnam,Arun,Credit Card,Store
+ORD-0072,4/10/2026,CUST-038,Ishita,Notebook,Stationery,5,80,0,400,125,Kerala,Kozhikode,Meena,Cash,Store
+ORD-0166,4/13/2026,CUST-006,Kavya,Notebook,Stationery,4,80,0,320,100,Tamil Nadu,Trichy,Rahul,Net Banking,Store
+ORD-0087,4/15/2026,CUST-035,Naveen,Office Chair,Furniture,8,6500,0,52000,10400,Andhra Pradesh,Tirupati,Kavin,Credit Card,Store
+ORD-0200,4/15/2026,CUST-053,Naveen,Notebook,Stationery,3,80,10,216,69,Kerala,Thrissur,Nisha,UPI,Phone Order
+ORD-0115,4/16/2026,CUST-009,Naveen,Laptop,Electronics,3,52000,15,132600,17550,Kerala,Kochi,Divya,Net Banking,Online
+ORD-0007,4/18/2026,CUST-035,Ananya,Backpack,Lifestyle,6,1600,5,9120,2280,Kerala,Kochi,Kavin,Net Banking,Phone Order
+ORD-0009,4/19/2026,CUST-073,Kavya,Laptop,Electronics,5,52000,0,260000,39000,Kerala,Thrissur,Divya,Debit Card,Store
+ORD-0150,4/20/2026,CUST-044,Sahana,Office Chair,Furniture,5,6500,0,32500,6500,Tamil Nadu,Trichy,Divya,Cash,Online
+ORD-0001,4/25/2026,CUST-018,Ananya,Backpack,Lifestyle,5,1600,0,8000,2000,Tamil Nadu,Chennai,Priya,Net Banking,Store
+ORD-0059,4/25/2026,CUST-084,Ananya,Smartphone,Electronics,1,18000,5,17100,2475,Andhra Pradesh,Vijayawada,Arun,UPI,Online
+ORD-0182,4/26/2026,CUST-045,Naveen,Mouse,Accessories,6,550,20,2640,795,Karnataka,Bengaluru,Rahul,UPI,Store
+ORD-0104,4/28/2026,CUST-078,Kavya,Smart Watch,Electronics,8,4200,5,31920,6780,Tamil Nadu,Salem,Divya,Cash,Phone Order
+ORD-0113,5/1/2026,CUST-047,Ananya,Smart Watch,Electronics,8,4200,10,30240,6360,Kerala,Kochi,Meena,Net Banking,Phone Order
+ORD-0117,5/2/2026,CUST-076,Kavya,Backpack,Lifestyle,1,1600,5,1520,380,Tamil Nadu,Coimbatore,Arun,Cash,Store
+ORD-0178,5/2/2026,CUST-064,Aarav,Pen Pack,Stationery,4,120,0,480,160,Karnataka,Bengaluru,Meena,Net Banking,Phone Order
+ORD-0090,5/5/2026,CUST-059,Naveen,Smart Watch,Electronics,8,4200,10,30240,6360,Kerala,Thrissur,Kavin,Debit Card,Online
+ORD-0010,5/7/2026,CUST-072,Naveen,Backpack,Lifestyle,5,1600,0,8000,2000,Andhra Pradesh,Vijayawada,Rahul,Net Banking,Store
+ORD-0082,5/9/2026,CUST-004,Ananya,Water Bottle,Lifestyle,6,450,15,2295,618.75,Tamil Nadu,Madurai,Divya,Net Banking,Phone Order
+ORD-0140,5/12/2026,CUST-026,Vikram,Smart Watch,Electronics,2,4200,0,8400,1800,Karnataka,Bengaluru,Kavin,UPI,Online
+ORD-0034,5/15/2026,CUST-021,Sahana,Laptop,Electronics,3,52000,20,124800,15600,Tamil Nadu,Trichy,Sanjay,Net Banking,Online
+ORD-0132,5/20/2026,CUST-028,Naveen,Notebook,Stationery,8,80,10,576,184,Andhra Pradesh,Visakhapatnam,Priya,Credit Card,Store
+ORD-0154,5/25/2026,CUST-049,Naveen,Keyboard,Accessories,8,900,10,6480,1820,Kerala,Kozhikode,Sanjay,Cash,Online
+ORD-0052,5/27/2026,CUST-031,Rohan,Notebook,Stationery,8,80,0,640,200,Karnataka,Mysuru,Meena,Credit Card,Phone Order
+ORD-0005,5/31/2026,CUST-081,Lakshmi,Notebook,Stationery,2,80,15,136,44,Tamil Nadu,Madurai,Meena,Net Banking,Online
+ORD-0069,5/31/2026,CUST-029,Aditya,Smart Watch,Electronics,1,4200,0,4200,900,Andhra Pradesh,Visakhapatnam,Divya,Credit Card,Phone Order
+ORD-0107,6/1/2026,CUST-044,Ananya,Pen Pack,Stationery,5,120,10,540,185,Kerala,Kochi,Nisha,UPI,Online
+ORD-0170,6/1/2026,CUST-040,Sahana,Office Chair,Furniture,6,6500,20,31200,5850,Tamil Nadu,Chennai,Sanjay,Cash,Phone Order
+ORD-0160,6/4/2026,CUST-016,Aarav,Headphones,Electronics,5,2200,0,11000,2750,Andhra Pradesh,Vijayawada,Divya,Debit Card,Phone Order
+ORD-0081,6/5/2026,CUST-052,Rohan,Mouse,Accessories,2,550,10,990,292.5,Kerala,Thrissur,Nisha,Debit Card,Online
+ORD-0142,6/5/2026,CUST-036,Lakshmi,Notebook,Stationery,8,80,20,512,168,Tamil Nadu,Madurai,Arun,Credit Card,Phone Order
+ORD-0047,6/8/2026,CUST-029,Ishita,Backpack,Lifestyle,4,1600,20,5120,1280,Kerala,Kochi,Kavin,UPI,Online
+ORD-0017,6/9/2026,CUST-052,Kavya,Mouse,Accessories,4,550,20,1760,530,Andhra Pradesh,Vijayawada,Nisha,Net Banking,Store
+ORD-0061,6/9/2026,CUST-014,Lakshmi,Mouse,Accessories,2,550,0,1100,320,Kerala,Kochi,Arun,Credit Card,Phone Order
+ORD-0026,6/10/2026,CUST-008,Aarav,Keyboard,Accessories,1,900,20,720,205,Tamil Nadu,Salem,Nisha,Net Banking,Phone Order
+ORD-0180,6/12/2026,CUST-083,Ananya,Desk,Furniture,2,8500,0,17000,3400,Andhra Pradesh,Tirupati,Nisha,Debit Card,Phone Order
+ORD-0187,6/13/2026,CUST-045,Aditya,Keyboard,Accessories,3,900,5,2565,716.25,Kerala,Kozhikode,Kavin,Credit Card,Phone Order
+ORD-0058,6/17/2026,CUST-044,Aditya,Mouse,Accessories,4,550,10,1980,585,Andhra Pradesh,Visakhapatnam,Rahul,Debit Card,Store
+ORD-0149,6/18/2026,CUST-017,Naveen,Water Bottle,Lifestyle,7,450,20,2520,682.5,Tamil Nadu,Trichy,Priya,Debit Card,Phone Order
+ORD-0164,6/20/2026,CUST-018,Aarav,Smartphone,Electronics,2,18000,15,30600,4050,Kerala,Kochi,Meena,Net Banking,Store
+ORD-0056,6/22/2026,CUST-052,Vikram,Mouse,Accessories,1,550,10,495,146.25,Andhra Pradesh,Visakhapatnam,Nisha,Cash,Phone Order
+ORD-0013,6/24/2026,CUST-015,Rohan,Pen Pack,Stationery,5,120,20,480,170,Tamil Nadu,Chennai,Sanjay,Cash,Store
+ORD-0067,6/24/2026,CUST-036,Lakshmi,Headphones,Electronics,6,2200,5,12540,3135,Andhra Pradesh,Vijayawada,Rahul,Net Banking,Online
+ORD-0074,6/24/2026,CUST-024,Aarav,Water Bottle,Lifestyle,8,450,10,3240,870,Kerala,Thrissur,Rahul,Debit Card,Online
+ORD-0091,6/24/2026,CUST-065,Rohan,Water Bottle,Lifestyle,5,450,10,2025,543.75,Karnataka,Bengaluru,Arun,Credit Card,Phone Order
+ORD-0145,6/25/2026,CUST-011,Naveen,Pen Pack,Stationery,8,120,0,960,320,Karnataka,Bengaluru,Kavin,UPI,Online
+ORD-0171,6/30/2026,CUST-079,Aditya,Notebook,Stationery,1,80,20,64,21,Kerala,Thrissur,Rahul,UPI,Online
+ORD-0004,7/3/2026,CUST-045,Lakshmi,Office Chair,Furniture,7,6500,0,45500,9100,Tamil Nadu,Chennai,Rahul,UPI,Phone Order
+ORD-0174,7/7/2026,CUST-051,Kavya,Notebook,Stationery,3,80,15,204,66,Tamil Nadu,Salem,Rahul,Cash,Online
+ORD-0192,7/7/2026,CUST-052,Kavya,Smartphone,Electronics,5,18000,20,72000,9000,Andhra Pradesh,Vijayawada,Arun,Debit Card,Online
+ORD-0109,7/10/2026,CUST-014,Ishita,Backpack,Lifestyle,7,1600,20,8960,2240,Kerala,Kozhikode,Nisha,UPI,Phone Order
+ORD-0146,7/10/2026,CUST-037,Aditya,Smart Watch,Electronics,3,4200,5,11970,2542.5,Andhra Pradesh,Visakhapatnam,Sanjay,Credit Card,Phone Order
+ORD-0194,7/11/2026,CUST-044,Naveen,Water Bottle,Lifestyle,2,450,10,810,217.5,Tamil Nadu,Coimbatore,Meena,Cash,Online
+ORD-0193,7/17/2026,CUST-065,Sahana,Water Bottle,Lifestyle,5,450,0,2250,600,Karnataka,Mysuru,Rahul,Net Banking,Phone Order
+ORD-0196,7/21/2026,CUST-079,Rohan,Headphones,Electronics,6,2200,0,13200,3300,Karnataka,Mysuru,Meena,Net Banking,Phone Order
+ORD-0108,7/22/2026,CUST-002,Rohan,Keyboard,Accessories,6,900,0,5400,1500,Andhra Pradesh,Tirupati,Priya,Debit Card,Store
+ORD-0024,7/25/2026,CUST-008,Vikram,Headphones,Electronics,8,2200,0,17600,4400,Andhra Pradesh,Visakhapatnam,Sanjay,UPI,Store
+ORD-0138,7/25/2026,CUST-068,Ananya,Desk,Furniture,7,8500,15,50575,9668.75,Tamil Nadu,Coimbatore,Sanjay,Credit Card,Phone Order
+ORD-0068,7/28/2026,CUST-063,Naveen,Pen Pack,Stationery,4,120,20,384,136,Karnataka,Bengaluru,Divya,Debit Card,Phone Order
+ORD-0084,7/29/2026,CUST-043,Kavya,Desk,Furniture,8,8500,5,64600,12750,Andhra Pradesh,Vijayawada,Priya,Cash,Store
+ORD-0093,7/30/2026,CUST-006,Kavya,Keyboard,Accessories,7,900,0,6300,1750,Karnataka,Mangaluru,Nisha,Debit Card,Store
+ORD-0037,7/31/2026,CUST-004,Vikram,Water Bottle,Lifestyle,3,450,0,1350,360,Karnataka,Bengaluru,Meena,Debit Card,Phone Order
+ORD-0048,8/1/2026,CUST-081,Lakshmi,Keyboard,Accessories,2,900,10,1620,455,Andhra Pradesh,Tirupati,Divya,Debit Card,Store
+ORD-0106,8/1/2026,CUST-023,Ishita,Office Chair,Furniture,5,6500,5,30875,6093.75,Karnataka,Bengaluru,Kavin,Net Banking,Store
+ORD-0123,8/1/2026,CUST-013,Kavya,Keyboard,Accessories,8,900,10,6480,1820,Andhra Pradesh,Visakhapatnam,Sanjay,Credit Card,Phone Order
+ORD-0055,8/3/2026,CUST-069,Naveen,Notebook,Stationery,5,80,10,360,115,Tamil Nadu,Trichy,Divya,Debit Card,Online
+ORD-0130,8/3/2026,CUST-059,Kavya,Backpack,Lifestyle,4,1600,10,5760,1440,Tamil Nadu,Chennai,Kavin,Credit Card,Store
+ORD-0044,8/4/2026,CUST-049,Vikram,Desk,Furniture,3,8500,0,25500,5100,Kerala,Kozhikode,Rahul,Debit Card,Phone Order
+ORD-0054,8/4/2026,CUST-050,Lakshmi,Pen Pack,Stationery,1,120,0,120,40,Andhra Pradesh,Visakhapatnam,Arun,Net Banking,Store
+ORD-0021,8/5/2026,CUST-053,Sahana,Keyboard,Accessories,7,900,5,5985,1671.25,Tamil Nadu,Chennai,Arun,UPI,Online
+ORD-0049,8/6/2026,CUST-029,Vikram,Desk,Furniture,1,8500,0,8500,1700,Karnataka,Bengaluru,Nisha,UPI,Phone Order
+ORD-0169,8/6/2026,CUST-011,Aditya,Notebook,Stationery,5,80,0,400,125,Kerala,Kozhikode,Kavin,Net Banking,Store
+ORD-0064,8/10/2026,CUST-047,Sahana,Office Chair,Furniture,8,6500,0,52000,10400,Tamil Nadu,Madurai,Kavin,Debit Card,Online
+ORD-0181,8/10/2026,CUST-065,Aarav,Pen Pack,Stationery,3,120,0,360,120,Kerala,Kochi,Priya,Net Banking,Online
+ORD-0041,8/11/2026,CUST-045,Kavya,Water Bottle,Lifestyle,2,450,15,765,206.25,Kerala,Kochi,Sanjay,Net Banking,Phone Order
+ORD-0065,8/12/2026,CUST-076,Rohan,Smart Watch,Electronics,8,4200,10,30240,6360,Kerala,Kozhikode,Meena,Cash,Online
+ORD-0031,8/13/2026,CUST-070,Rohan,Smartphone,Electronics,5,18000,0,90000,13500,Karnataka,Mysuru,Arun,Net Banking,Store
+ORD-0168,8/14/2026,CUST-050,Kavya,Smartphone,Electronics,7,18000,20,100800,12600,Kerala,Thrissur,Kavin,Debit Card,Phone Order
+ORD-0101,8/15/2026,CUST-045,Lakshmi,Laptop,Electronics,3,52000,0,156000,23400,Andhra Pradesh,Visakhapatnam,Rahul,Debit Card,Phone Order
+ORD-0153,8/18/2026,CUST-030,Naveen,Backpack,Lifestyle,5,1600,20,6400,1600,Karnataka,Mysuru,Divya,Credit Card,Store
+ORD-0079,8/21/2026,CUST-010,Ishita,Keyboard,Accessories,5,900,20,3600,1025,Kerala,Kozhikode,Rahul,Net Banking,Phone Order
+ORD-0089,8/25/2026,CUST-016,Vikram,Pen Pack,Stationery,4,120,0,480,160,Andhra Pradesh,Vijayawada,Nisha,Credit Card,Phone Order
+ORD-0100,8/25/2026,CUST-082,Rohan,Keyboard,Accessories,3,900,0,2700,750,Andhra Pradesh,Tirupati,Nisha,Credit Card,Phone Order
+ORD-0083,8/29/2026,CUST-067,Sahana,Laptop,Electronics,1,52000,0,52000,7800,Kerala,Kozhikode,Rahul,Cash,Phone Order
+ORD-0051,9/1/2026,CUST-058,Rohan,Smart Watch,Electronics,8,4200,0,33600,7200,Andhra Pradesh,Tirupati,Divya,Credit Card,Phone Order
+ORD-0165,9/3/2026,CUST-081,Vikram,Backpack,Lifestyle,8,1600,20,10240,2560,Karnataka,Mangaluru,Kavin,UPI,Phone Order
+ORD-0155,9/4/2026,CUST-048,Naveen,Water Bottle,Lifestyle,1,450,20,360,97.5,Karnataka,Mysuru,Priya,Net Banking,Online
+ORD-0092,9/5/2026,CUST-045,Kavya,Mouse,Accessories,8,550,15,3740,1115,Andhra Pradesh,Vijayawada,Sanjay,Debit Card,Store
+ORD-0102,9/5/2026,CUST-014,Ishita,Mouse,Accessories,4,550,10,1980,585,Andhra Pradesh,Visakhapatnam,Sanjay,Net Banking,Store
+ORD-0033,9/8/2026,CUST-033,Aarav,Keyboard,Accessories,5,900,15,3825,1081.25,Kerala,Kochi,Priya,Debit Card,Store
+ORD-0191,9/11/2026,CUST-077,Sahana,Water Bottle,Lifestyle,1,450,5,427.5,114.38,Kerala,Kochi,Rahul,Net Banking,Online
+ORD-0094,9/15/2026,CUST-076,Kavya,Backpack,Lifestyle,1,1600,0,1600,400,Karnataka,Mysuru,Priya,Debit Card,Online
+ORD-0157,9/15/2026,CUST-048,Ishita,Office Chair,Furniture,1,6500,10,5850,1137.5,Tamil Nadu,Madurai,Sanjay,UPI,Store
+ORD-0002,9/16/2026,CUST-078,Aarav,Laptop,Electronics,4,52000,0,208000,31200,Tamil Nadu,Chennai,Divya,Net Banking,Store
+ORD-0011,9/18/2026,CUST-064,Ananya,Water Bottle,Lifestyle,4,450,0,1800,480,Andhra Pradesh,Visakhapatnam,Arun,UPI,Online
+ORD-0139,9/19/2026,CUST-082,Ananya,Office Chair,Furniture,3,6500,0,19500,3900,Karnataka,Mysuru,Divya,Credit Card,Store
+ORD-0156,9/20/2026,CUST-019,Aditya,Mouse,Accessories,5,550,10,2475,731.25,Tamil Nadu,Coimbatore,Priya,Cash,Store
+ORD-0016,9/30/2026,CUST-017,Vikram,Keyboard,Accessories,8,900,0,7200,2000,Tamil Nadu,Chennai,Nisha,Net Banking,Online
+ORD-0063,9/30/2026,CUST-055,Kavya,Water Bottle,Lifestyle,1,450,5,427.5,114.38,Tamil Nadu,Salem,Priya,Net Banking,Phone Order
+ORD-0135,9/30/2026,CUST-030,Naveen,Notebook,Stationery,3,80,10,216,69,Andhra Pradesh,Vijayawada,Meena,UPI,Store
+ORD-0183,10/1/2026,CUST-012,Naveen,Keyboard,Accessories,5,900,15,3825,1081.25,Kerala,Kochi,Kavin,Net Banking,Phone Order
+ORD-0040,10/2/2026,CUST-043,Aarav,Smartphone,Electronics,7,18000,20,100800,12600,Kerala,Thrissur,Priya,Credit Card,Online
+ORD-0030,10/3/2026,CUST-028,Naveen,Laptop,Electronics,2,52000,0,104000,15600,Andhra Pradesh,Tirupati,Rahul,Cash,Store
+ORD-0151,10/4/2026,CUST-068,Aarav,Headphones,Electronics,2,2200,15,3740,935,Tamil Nadu,Trichy,Meena,Net Banking,Online
+ORD-0086,10/5/2026,CUST-060,Aditya,Smartphone,Electronics,1,18000,20,14400,1800,Andhra Pradesh,Tirupati,Arun,Cash,Phone Order
+ORD-0177,10/5/2026,CUST-038,Rohan,Office Chair,Furniture,2,6500,15,11050,2112.5,Kerala,Kozhikode,Kavin,Cash,Store
+ORD-0023,10/9/2026,CUST-013,Aarav,Mouse,Accessories,2,550,10,990,292.5,Andhra Pradesh,Vijayawada,Arun,UPI,Online
+ORD-0070,10/9/2026,CUST-043,Kavya,Water Bottle,Lifestyle,6,450,10,2430,652.5,Kerala,Thrissur,Nisha,Credit Card,Store
+ORD-0073,10/11/2026,CUST-038,Vikram,Laptop,Electronics,1,52000,0,52000,7800,Karnataka,Mysuru,Nisha,UPI,Online
+ORD-0025,10/12/2026,CUST-085,Sahana,Mouse,Accessories,7,550,20,3080,927.5,Andhra Pradesh,Visakhapatnam,Kavin,Cash,Store
+ORD-0125,10/15/2026,CUST-072,Kavya,Smart Watch,Electronics,1,4200,15,3570,742.5,Kerala,Kochi,Priya,Debit Card,Store
+ORD-0141,10/17/2026,CUST-083,Lakshmi,Backpack,Lifestyle,8,1600,20,10240,2560,Andhra Pradesh,Visakhapatnam,Meena,Credit Card,Online
+ORD-0020,10/20/2026,CUST-074,Sahana,Notebook,Stationery,3,80,20,192,63,Karnataka,Mangaluru,Divya,Debit Card,Store
+ORD-0144,10/20/2026,CUST-084,Ishita,Water Bottle,Lifestyle,1,450,10,405,108.75,Andhra Pradesh,Visakhapatnam,Meena,Net Banking,Store
+ORD-0162,10/20/2026,CUST-054,Vikram,Desk,Furniture,6,8500,0,51000,10200,Tamil Nadu,Salem,Priya,Net Banking,Store
+ORD-0045,10/24/2026,CUST-078,Kavya,Laptop,Electronics,4,52000,10,187200,26000,Kerala,Thrissur,Nisha,Debit Card,Store
+ORD-0035,10/26/2026,CUST-071,Vikram,Smartphone,Electronics,1,18000,5,17100,2475,Tamil Nadu,Coimbatore,Sanjay,Cash,Online
+ORD-0062,10/31/2026,CUST-081,Ishita,Backpack,Lifestyle,4,1600,0,6400,1600,Andhra Pradesh,Visakhapatnam,Priya,Credit Card,Phone Order
+ORD-0076,11/2/2026,CUST-080,Ishita,Smartphone,Electronics,7,18000,15,107100,14175,Karnataka,Bengaluru,Sanjay,Debit Card,Store
+ORD-0161,11/2/2026,CUST-069,Aarav,Water Bottle,Lifestyle,2,450,10,810,217.5,Andhra Pradesh,Vijayawada,Divya,Cash,Store
+ORD-0126,11/4/2026,CUST-040,Kavya,Backpack,Lifestyle,1,1600,5,1520,380,Andhra Pradesh,Tirupati,Priya,Net Banking,Phone Order
+ORD-0088,11/8/2026,CUST-031,Vikram,Smart Watch,Electronics,1,4200,20,3360,690,Andhra Pradesh,Vijayawada,Rahul,Net Banking,Online
+ORD-0066,11/9/2026,CUST-049,Kavya,Mouse,Accessories,8,550,15,3740,1115,Andhra Pradesh,Vijayawada,Arun,Debit Card,Store
+ORD-0159,11/12/2026,CUST-001,Ananya,Notebook,Stationery,8,80,10,576,184,Karnataka,Mangaluru,Arun,Credit Card,Online
+ORD-0121,11/16/2026,CUST-082,Lakshmi,Water Bottle,Lifestyle,3,450,5,1282.5,343.12,Karnataka,Bengaluru,Meena,Debit Card,Phone Order
+ORD-0152,11/16/2026,CUST-022,Sahana,Water Bottle,Lifestyle,3,450,0,1350,360,Andhra Pradesh,Vijayawada,Arun,Debit Card,Store
+ORD-0075,11/19/2026,CUST-007,Vikram,Smartphone,Electronics,2,18000,15,30600,4050,Andhra Pradesh,Visakhapatnam,Kavin,Net Banking,Store
+ORD-0163,11/22/2026,CUST-050,Kavya,Smartphone,Electronics,8,18000,0,144000,21600,Tamil Nadu,Madurai,Rahul,UPI,Store
+ORD-0008,11/24/2026,CUST-072,Ishita,Keyboard,Accessories,7,900,5,5985,1671.25,Karnataka,Mysuru,Meena,UPI,Online
+ORD-0185,11/24/2026,CUST-004,Sahana,Backpack,Lifestyle,7,1600,15,9520,2380,Karnataka,Mangaluru,Rahul,Credit Card,Store
+ORD-0057,11/26/2026,CUST-055,Vikram,Pen Pack,Stationery,1,120,0,120,40,Tamil Nadu,Madurai,Nisha,Cash,Online
+ORD-0105,11/27/2026,CUST-006,Rohan,Mouse,Accessories,2,550,20,880,265,Karnataka,Mangaluru,Nisha,UPI,Phone Order
+ORD-0158,11/29/2026,CUST-043,Vikram,Keyboard,Accessories,2,900,20,1440,410,Tamil Nadu,Trichy,Kavin,UPI,Store
+ORD-0095,12/2/2026,CUST-020,Ananya,Pen Pack,Stationery,3,120,10,324,111,Andhra Pradesh,Vijayawada,Nisha,Credit Card,Store
+ORD-0112,12/2/2026,CUST-013,Sahana,Office Chair,Furniture,3,6500,10,17550,3412.5,Andhra Pradesh,Tirupati,Sanjay,Credit Card,Online
+ORD-0198,12/2/2026,CUST-075,Lakshmi,Mouse,Accessories,8,550,5,4180,1225,Tamil Nadu,Salem,Divya,UPI,Phone Order
+ORD-0128,12/3/2026,CUST-035,Aarav,Water Bottle,Lifestyle,1,450,15,382.5,103.12,Karnataka,Mysuru,Kavin,Credit Card,Phone Order
+ORD-0103,12/4/2026,CUST-051,Rohan,Water Bottle,Lifestyle,5,450,0,2250,600,Kerala,Kozhikode,Arun,Net Banking,Phone Order
+ORD-0148,12/6/2026,CUST-019,Kavya,Backpack,Lifestyle,2,1600,15,2720,680,Karnataka,Mysuru,Rahul,Debit Card,Online
+ORD-0050,12/8/2026,CUST-068,Naveen,Keyboard,Accessories,3,900,10,2430,682.5,Tamil Nadu,Madurai,Meena,Debit Card,Phone Order
+ORD-0133,12/8/2026,CUST-040,Aarav,Smartphone,Electronics,8,18000,15,122400,16200,Kerala,Kozhikode,Divya,Debit Card,Phone Order
+ORD-0096,12/12/2026,CUST-069,Aditya,Water Bottle,Lifestyle,2,450,5,855,228.75,Andhra Pradesh,Tirupati,Meena,Debit Card,Phone Order
+ORD-0199,12/15/2026,CUST-032,Aarav,Notebook,Stationery,7,80,0,560,175,Karnataka,Mangaluru,Priya,Cash,Online
+ORD-0036,12/16/2026,CUST-032,Ananya,Mouse,Accessories,6,550,0,3300,960,Kerala,Kochi,Meena,Net Banking,Store
+,,,,,,,,,,,,,,,
+,,,,,,,,,Total_sales_amount,Total_profit,,,,,
+,,,,,,,,,"? 5,996,547.00","? 952,544.25",,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,Average_sales,Average_profit,,,,,
+,,,,,,,,,"? 29,982.74","? 4,762.72",,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,Maximum_sales,Maximum_sales,,,,,
+,,,,,,,,,"? 364,000.00","? 54,600.00",,,,,
+,,,,,,,,,,,,,,,
+,,,,,,,,,Minimum_sales,Minimum_profit,,,,,
+,,,,,,,,,? 64.00,? 21.00,,,,,
